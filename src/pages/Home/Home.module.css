@@ -1,0 +1,80 @@
+.introduction {
+    text-align: center;
+    padding: 80px 20px;
+    background: #ffffff;
+  }
+  
+  .introduction h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .introduction p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #666;
+  }
+  
+  .languages {
+    padding: 100px 50px;
+    background: #faf8f6;
+    text-align: center;
+  }
+  
+  .languages h2 {
+    font-size: 3rem;
+    margin-bottom: 60px;
+    color: #333;
+  }
+  
+  .languageGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+  
+  .languageGrid span {
+    font-size: 2rem;
+    color: #555;
+    font-weight: 500;
+  }
+  
+  .howWeWork {
+    padding: 100px 50px;
+    background: #f5f0e7;
+    text-align: center;
+  }
+  
+  .howWeWork h2 {
+    font-size: 3rem;
+    margin-bottom: 60px;
+    color: #333;
+  }
+  
+  .steps {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .steps div {
+    width: 320px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  }
+  
+  .steps h3 {
+    margin-bottom: 15px;
+    color: #c12772;
+  }
+  
+  .steps p {
+    color: #666;
+    line-height: 1.6;
+  }

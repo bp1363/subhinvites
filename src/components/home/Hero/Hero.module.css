@@ -1,0 +1,65 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 100px 120px;
+
+  min-height: 650px;
+  width: 100%;
+
+  background: #f8f5f6;
+}
+  .left {
+    width: 55%;
+  }
+  
+  .left {
+    width: 50%;
+  }
+  
+  .left p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #555;
+    max-width: 600px;
+  }
+  
+  .left p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.8;
+  }
+  
+  .whatsappBtn {
+    margin-top: 30px;
+  
+    border: none;
+    background: #25d366;
+    color: white;
+  
+    padding: 16px 30px;
+    border-radius: 30px;
+  
+    cursor: pointer;
+  }
+  
+  .right {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .mobileMockup {
+    width: 280px;
+    height: 500px;
+  
+    border-radius: 30px;
+    background: white;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }

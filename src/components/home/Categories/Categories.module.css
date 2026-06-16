@@ -1,0 +1,52 @@
+.categoriesSection {
+    padding: 80px 120px;
+    background: white;
+  }
+  
+  .heading {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .heading h2 {
+    font-size: 2.5rem;
+    color: #222;
+  }
+  
+  .heading p {
+    color: #666;
+    margin-top: 10px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+  }
+  
+  .card {
+    background: #fff;
+    border: 1px solid #eee;
+  
+    height: 180px;
+  
+    border-radius: 20px;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    text-decoration: none;
+  
+    color: #c12772;
+  
+    font-size: 1.2rem;
+    font-weight: 600;
+  
+    transition: all 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }

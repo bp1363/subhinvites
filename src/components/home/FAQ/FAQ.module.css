@@ -1,0 +1,48 @@
+.section {
+    padding: 100px 80px;
+    background: #fafafa;
+  }
+  
+  .section h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 60px;
+  }
+  
+  .container {
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .item {
+    margin-bottom: 20px;
+  }
+  
+  .question {
+    width: 100%;
+  
+    padding: 25px;
+  
+    border: none;
+  
+    background: white;
+  
+    text-align: left;
+  
+    font-size: 1.2rem;
+  
+    font-weight: 600;
+  
+    cursor: pointer;
+  
+    border-radius: 10px;
+  
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .answer {
+    padding: 20px;
+    background: white;
+    color: #666;
+    line-height: 1.6;
+  }

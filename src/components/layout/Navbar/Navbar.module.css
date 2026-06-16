@@ -1,0 +1,107 @@
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+    padding: 0 60px;
+  
+    background: #fff;
+  
+    border-bottom: 1px solid #e5e5e5;
+  
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .logo a {
+    text-decoration: none;
+  
+    font-size: 28px;
+    font-weight: 700;
+  
+    color: #c12772;
+  }
+  
+  .navLinks {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  
+    list-style: none;
+  }
+  
+  .navLinks a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+  }
+  
+  .dropdownContainer {
+    position: relative;
+    cursor: pointer;
+  }
+  
+  .dropdownBtn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .dropdown {
+    position: absolute;
+  
+    top: 40px;
+    left: 0;
+  
+    width: 220px;
+  
+    background: white;
+  
+    border-radius: 8px;
+  
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+  
+    overflow: hidden;
+  }
+  
+  .dropdownItem {
+    display: block;
+  
+    padding: 14px 18px;
+  
+    text-decoration: none;
+  
+    color: #333;
+  }
+  
+  .dropdownItem:hover {
+    background: #f7f7f7;
+  }
+  
+  .authButtons {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .loginBtn,
+  .signupBtn {
+    text-decoration: none;
+  
+    padding: 10px 22px;
+  
+    border-radius: 25px;
+  
+    font-weight: 600;
+  }
+  
+  .loginBtn {
+    border: 1px solid #c12772;
+    color: #c12772;
+  }
+  
+  .signupBtn {
+    background: #c12772;
+    color: white;
+  }
